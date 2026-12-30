@@ -239,7 +239,7 @@
               Frontend Web Developer &nbsp;|&nbsp; Video Editor &nbsp;|&nbsp; Remote Tech &amp; Content Support
             </p>
             <p class="mt-5 text-base sm:text-lg leading-relaxed text-slate-600 dark:text-slate-300 max-w-2xl">
-              Frontend web developer with 3+ years of experience building responsive React and MERN-stack interfaces, who also offers video editing (After Effects, Premiere Pro, CapCut) and remote admin support. Backed by 6+ years of business management experience coordinating clients, suppliers, paperwork and teams.
+              Frontend web developer with 3+ years of experience building responsive React and MERN-stack interfaces, who also offers video editing (After Effects, Premiere Pro, CapCut) and remote admin support. I also use AI-assisted development and explore workflow automation. Backed by 6+ years of business management experience coordinating clients, suppliers, paperwork and teams.
             </p>
 
             <div class="mt-8 flex flex-wrap items-center gap-3 no-print">
@@ -332,7 +332,7 @@
         <div class="md:col-span-8 space-y-5">
           <div class="theme-card border rounded-2xl p-6 sm:p-7">
             <p class="text-base leading-relaxed text-slate-700 dark:text-slate-300">
-              Frontend web developer with 3+ years of experience building responsive React and MERN-stack interfaces, who also offers video editing (After Effects, Premiere Pro, CapCut) and remote admin support. Backed by 6+ years of business management experience coordinating clients, suppliers, paperwork and teams. Reliable, detail-oriented and comfortable working independently with international clients.
+              Frontend web developer with 3+ years of experience building responsive React and MERN-stack interfaces, who also offers video editing (After Effects, Premiere Pro, CapCut) and remote admin support. I also use AI-assisted development and explore workflow automation. Backed by 6+ years of business management experience coordinating clients, suppliers, paperwork and teams. Reliable, detail-oriented and comfortable working independently with international clients.
             </p>
             <div class="mt-6 grid sm:grid-cols-3 gap-4 pt-5 border-t border-slate-200 dark:border-slate-800">
               <div class="flex items-start gap-3">
@@ -712,6 +712,8 @@
               <div>
                 <label for="service-select" class="block text-xs font-semibold text-slate-700 dark:text-slate-300 mb-1.5">Service Needed</label>
                 <select id="service-select" name="service" class="w-full px-3.5 py-2.5 rounded-xl text-sm border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-900 text-slate-900 dark:text-white focus:outline-none focus:ring-2 focus:ring-indigo-500">
+                  <option value="AI-assisted website prototyping and development">AI-assisted website prototyping and development</option>
+                  <option value="AI workflow automation for repetitive tasks">AI workflow automation for repetitive tasks</option>
                   <option value="Responsive website and landing page development (React, WordPress)">Responsive website and landing page development (React, WordPress)</option>
                   <option value="Frontend development and API integration for MERN projects">Frontend development and API integration for MERN projects</option>
                   <option value="Video editing and motion graphics for social media and business content">Video editing and motion graphics for social media and business content</option>
@@ -789,6 +791,8 @@
       { id: 'wp', name: 'WordPress', category: 'Web Development', icon: 'layout', accent: 'indigo' },
       { id: 'rest', name: 'REST API integration', category: 'Web Development', icon: 'plug', accent: 'indigo' },
       { id: 'git', name: 'Git', category: 'Web Development', icon: 'git-branch', accent: 'indigo' },
+      { id: 'ai-dev', name: 'AI-assisted development (vibe coding)', category: 'AI & Automation', icon: 'sparkles', accent: 'cyan' },
+      { id: 'ai-auto', name: 'AI workflow automation', category: 'AI & Automation', icon: 'workflow', accent: 'cyan' },
       { id: 'ae', name: 'Adobe After Effects', category: 'Video Editing', icon: 'sparkles', accent: 'cyan' },
       { id: 'pr', name: 'Adobe Premiere Pro', category: 'Video Editing', icon: 'film', accent: 'cyan' },
       { id: 'capcut', name: 'CapCut', category: 'Video Editing', icon: 'scissors', accent: 'cyan' },
@@ -805,6 +809,7 @@
     const SKILL_CATEGORIES = [
       'All',
       'Web Development',
+      'AI & Automation',
       'Video Editing',
       'Admin & Office Tools',
       'Professional Strengths',
@@ -826,6 +831,22 @@
         icon: 'cpu',
         accent: 'cyan',
         tools: ['React', 'Node.js', 'Express', 'MongoDB', 'REST API'],
+      },
+      {
+        id: 'srv-ai-dev',
+        title: 'AI-assisted website prototyping and development (vibe coding)',
+        category: 'AI-assisted Development',
+        icon: 'sparkles',
+        accent: 'indigo',
+        tools: ['AI coding tools', 'React', 'Code review'],
+      },
+      {
+        id: 'srv-ai-auto',
+        title: 'AI workflow automation for repetitive tasks',
+        category: 'AI Automation',
+        icon: 'workflow',
+        accent: 'cyan',
+        tools: ['Workflow design', 'AI tools', 'API integration'],
       },
       {
         id: 'srv-video',
