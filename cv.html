@@ -7,12 +7,14 @@
 <meta name="description" content="Azharul Islam — Frontend Web Developer, Video Editor and Remote Tech &amp; Content Support.">
 <style>
 *{box-sizing:border-box}body{margin:0;background:#eef2f7;color:#17243b;font:16px/1.6 system-ui,-apple-system,Segoe UI,sans-serif}a{color:#2455a8;text-underline-offset:3px}a:hover{color:#123776}nav{max-width:960px;margin:20px auto;display:flex;gap:12px;flex-wrap:wrap;padding:0 18px}nav a{display:inline-block;padding:9px 15px;border:1px solid #bdcce0;border-radius:9px;text-decoration:none;font-weight:600;background:white}nav a.primary{background:#244fc2;color:white;border-color:#244fc2}main{max-width:960px;margin:0 auto 40px;background:white;border:1px solid #d7e0eb;border-radius:18px;overflow:hidden;box-shadow:0 8px 30px #1a305510}header{background:#14294b;color:white;padding:38px clamp(20px,5vw,52px)}h1{font-size:clamp(32px,6vw,52px);line-height:1.15;margin:0 0 8px}header p{margin:0 0 16px;color:#d7e5fc;font-weight:500}header a{color:#bcd8ff}header a:hover{color:white}.links{display:flex;flex-wrap:wrap;gap:8px 22px;font-size:14px}.body{padding:12px clamp(20px,5vw,52px) 38px}section{padding:19px 0;border-bottom:1px solid #dce4ef}section:last-child{border-bottom:0}h2{margin:0 0 10px;font-size:23px;color:#173969}h3{margin:13px 0 2px;font-size:18px}p{margin:5px 0}ul{margin:6px 0;padding-left:23px}li{margin:4px 0}.date{color:#52647d;font-size:14px}.tags{display:flex;flex-wrap:wrap;gap:7px}.tags span{background:#edf3ff;border:1px solid #d0dff8;color:#244679;padding:4px 10px;border-radius:20px;font-size:14px}.contact{font-size:15px}footer{text-align:center;color:#52647d;padding:0 15px 20px;font-size:13px}@media(max-width:995px){main{margin:0 14px 28px}}@media print{body{background:white}nav,footer{display:none}main{margin:0;border:0;box-shadow:none}header{background:white;color:#17243b;padding:12px 0}header p,header a{color:#17243b}.body{padding:0}section{break-inside:avoid}}
+nav button{font:inherit;font-weight:600;cursor:pointer;padding:9px 15px;border:1px solid #bdcce0;border-radius:9px;background:white;color:#2455a8} @media print{ @page{size:A4;margin:15mm} body{font-size:11pt;line-height:1.4} header{padding:0 0 12px} h1{font-size:27pt} h2{font-size:16pt} h3{font-size:12pt} section{padding:10px 0} .body{padding:0} a{color:inherit;text-decoration:none} .tags span{padding:1px 6px;font-size:10pt} }
 </style>
 </head>
 <body>
 <nav aria-label="CV actions">
 <a href="/">Portfolio home</a>
 <a class="primary" href="/assets/azharul-islam-cv.pdf" download="Azharul-Islam-CV.pdf">Download PDF</a>
+<button type="button" id="print-cv">Print CV</button>
 </nav>
 <main>
 <header>
@@ -29,16 +31,16 @@
 </header>
 <div class="body">
 <section><h2>Professional Summary</h2>
-<p>Frontend web developer with 3+ years of experience building responsive React and MERN-stack interfaces. Also offers video editing and remote admin support, backed by 6+ years of business management experience coordinating clients, suppliers, paperwork and teams.</p></section>
+<p>Frontend web developer with 3+ years of experience building responsive React and MERN-stack interfaces, who also offers video editing (After Effects, Premiere Pro, CapCut) and remote admin support. Backed by 6+ years of business management experience coordinating clients, suppliers, paperwork and teams. Reliable, detail-oriented and comfortable working independently with international clients.</p></section>
 <section><h2>Core Skills</h2>
 <h3>Web Development</h3><div class="tags"><span>React</span><span>JavaScript</span><span>HTML</span><span>CSS</span><span>Node.js</span><span>Express</span><span>MongoDB</span><span>WordPress</span><span>REST APIs</span><span>Git</span></div>
 <h3>Creative &amp; Office Tools</h3><div class="tags"><span>After Effects</span><span>Premiere Pro</span><span>CapCut</span><span>MS Word</span><span>Excel</span><span>PowerPoint</span><span>Data Entry</span></div>
 <h3>Professional Strengths</h3><p>Problem solving, teamwork, time management and client coordination.</p></section>
 <section><h2>Work Experience</h2>
 <h3>Frontend Web Developer, Tech Hunt</h3><p class="date">February 2023 – Present</p>
-<ul><li>Build and maintain responsive React interfaces for phones, tablets and desktops.</li><li>Integrate frontend applications with backend APIs in the MERN stack.</li><li>Debug issues, improve site speed and apply basic accessibility practices.</li><li>Write maintainable code and use Git for version control and deployment updates.</li></ul>
+<ul><li>Build and maintain responsive user interfaces with React and modern front-end tools</li><li>Develop pages that work smoothly on phones, tablets and desktops</li><li>Integrate front-end applications with backend APIs in the MERN stack (Node.js, Express, MongoDB)</li><li>Debug issues, improve site speed and apply basic accessibility practices</li><li>Write clean, maintainable code, use Git for version control and help deploy updates</li></ul>
 <h3>Manager, Nazrul Enterprise</h3><p class="date">September 2015 – January 2022</p>
-<ul><li>Managed supplies of office stationery and computer accessories for private businesses and government offices.</li><li>Prepared tender and procurement paperwork, monitored stock and placed orders.</li><li>Coordinated deliveries, invoices and payments, and supervised and trained staff.</li></ul></section>
+<ul><li>Managed the supply of office stationery and computer accessories to private businesses and government offices</li><li>Prepared and handled government tenders and procurement paperwork</li><li>Monitored stock levels and placed orders on time to prevent shortages</li><li>Coordinated deliveries, invoices and payments with clients and suppliers</li><li>Supervised and trained staff to maintain high service quality</li></ul></section>
 <section><h2>Education</h2>
 <h3>B.Sc. in Computer Science and Engineering</h3><p>Tejgaon College</p>
 <h3>Higher Secondary Certificate, Science</h3><p>Dhaka Imperial College</p></section>
@@ -51,5 +53,11 @@
 </div>
 </main>
 <footer>Azharul Islam · Curriculum Vitae</footer>
+<script>
+document.getElementById('print-cv').addEventListener('click',()=>window.print());
+if(new URLSearchParams(location.search).get('print')==='1'){
+ window.addEventListener('load',()=>window.print(),{once:true});
+}
+</script>
 </body>
 </html>

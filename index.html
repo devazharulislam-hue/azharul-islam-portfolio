@@ -183,10 +183,10 @@
       </nav>
 
       <div class="flex items-center gap-2">
-        <button id="print-btn" type="button" title="Print or save as PDF" class="hidden sm:inline-flex items-center gap-1.5 px-3 py-2 rounded-lg text-xs font-medium border border-slate-300 dark:border-slate-700 text-slate-700 dark:text-slate-200 hover:bg-slate-200/60 dark:hover:bg-slate-800/80 transition-colors">
+        <a href="/cv.html?print=1" target="_blank" rel="noopener" title="Print your latest CV" class="hidden sm:inline-flex items-center gap-1.5 px-3 py-2 rounded-lg text-xs font-medium border border-slate-300 dark:border-slate-700 text-slate-700 dark:text-slate-200">
           <i data-lucide="printer" class="w-3.5 h-3.5"></i>
           <span>Print CV</span>
-        </button>
+        </a>
         <button id="theme-toggle" type="button" aria-label="Toggle dark and light theme" class="w-9 h-9 rounded-lg border border-slate-300 dark:border-slate-700 flex items-center justify-center text-slate-700 dark:text-slate-200 hover:bg-slate-200/60 dark:hover:bg-slate-800/80 transition-colors">
           <i data-lucide="sun" id="icon-sun" class="w-4 h-4 hidden dark:block"></i>
           <i data-lucide="moon" id="icon-moon" class="w-4 h-4 block dark:hidden"></i>
@@ -206,10 +206,10 @@
         <a href="#services" class="mobile-nav-link px-3 py-2.5 rounded-lg hover:bg-slate-200/70 dark:hover:bg-slate-800/70">Services</a>
         <a href="#education" class="mobile-nav-link px-3 py-2.5 rounded-lg hover:bg-slate-200/70 dark:hover:bg-slate-800/70">Education</a>
         <a href="#contact" class="mobile-nav-link px-3 py-2.5 rounded-lg hover:bg-slate-200/70 dark:hover:bg-slate-800/70">Contact</a>
-        <button id="print-btn-mobile" type="button" class="mt-1 inline-flex items-center justify-center gap-2 px-3 py-2.5 rounded-lg border border-slate-300 dark:border-slate-700 text-slate-700 dark:text-slate-200">
+        <a href="/cv.html?print=1" target="_blank" rel="noopener" title="Print your latest CV" class="mt-1 inline-flex items-center justify-center gap-2 px-3 py-2.5 rounded-lg border border-slate-300 dark:border-slate-700 text-slate-700 dark:text-slate-200">
           <i data-lucide="printer" class="w-4 h-4"></i>
           <span>Print CV</span>
-        </button>
+        </a>
       </div>
     </div>
   </header>
@@ -1158,10 +1158,7 @@
       const themeBtn = document.getElementById('theme-toggle');
       if (themeBtn) themeBtn.addEventListener('click', toggleTheme);
 
-      const printBtn = document.getElementById('print-btn');
-      const printBtnMobile = document.getElementById('print-btn-mobile');
-      if (printBtn) printBtn.addEventListener('click', () => window.print());
-      if (printBtnMobile) printBtnMobile.addEventListener('click', () => window.print());
+
 
       document.querySelectorAll('.copy-btn').forEach((btn) => {
         btn.addEventListener('click', () => {
